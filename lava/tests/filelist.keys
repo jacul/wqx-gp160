@@ -1,0 +1,7 @@
+run 1
+snap
+key down
+run 1
+key confirm
+run 2
+snap

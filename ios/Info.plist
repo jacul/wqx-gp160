@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Keys Xcode can't generate from build settings; it merges the rest into this file.
+     UIFileSharingEnabled shows the app's Documents folder in Finder and the Files app, where the
+     firmware image and the save files live.
+     UIRequiresFullScreen keeps the app out of iPad multitasking, which is what lets it stay
+     portrait-only on an iPad: an app that can share the screen must support every orientation. -->
+<plist version="1.0">
+<dict>
+	<key>UIFileSharingEnabled</key>
+	<true/>
+	<key>UIRequiresFullScreen</key>
+	<true/>
+</dict>
+</plist>

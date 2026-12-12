@@ -1,0 +1,10 @@
+run 1
+tap 140 103
+run 1
+tap 8 103 1.0
+run 1
+tap 24 103
+run 1
+key down 0.8
+run 1
+snap

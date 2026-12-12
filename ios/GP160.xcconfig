@@ -1,0 +1,6 @@
+// Project-wide build settings for the GP160 app.
+//
+// Signing needs a team, which identifies its owner and so stays out of the repository: it is
+// read from Local.xcconfig next to this file, which is untracked (copy Local.xcconfig.example).
+// Without it the app still builds for the simulator.
+#include? "Local.xcconfig"

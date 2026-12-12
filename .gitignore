@@ -1,0 +1,18 @@
+# Build output
+build/
+
+# Firmware images and saved flash are copyrighted by their owners: never commit them.
+firmware/
+*.obj
+*.nor
+*.state
+
+# Xcode per-user state
+xcuserdata/
+*.xcuserstate
+
+.DS_Store
+__pycache__/
+
+# Signing team for device builds (see ios/Local.xcconfig.example).
+Local.xcconfig

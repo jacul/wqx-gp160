@@ -1,0 +1,326 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		54CA89026FCD5371F09CAE4E /* gp160.c in Sources */ = {isa = PBXBuildFile; fileRef = 83943EFCA668220220FA8C0A /* gp160.c */; };
+		B1A2C3D4E5F60718293A4B5C /* gp160_bin.c in Sources */ = {isa = PBXBuildFile; fileRef = C2B3D4E5F60718293A4B5C6D /* gp160_bin.c */; };
+		E3F4A5B6C7D8E9F0A1B2C3D4 /* gmud.c in Sources */ = {isa = PBXBuildFile; fileRef = E1F2A3B4C5D6E7F8A9B0C1D2 /* gmud.c */; };
+		D1E2F3A4B5C6D7E8F9A0B1C2 /* link.c in Sources */ = {isa = PBXBuildFile; fileRef = D2E3F4A5B6C7D8E9F0A1B2C3 /* link.c */; };
+		FE165B2E64A1B0421D7B69A4 /* cpu6502.c in Sources */ = {isa = PBXBuildFile; fileRef = A44BE281EBD96143192231FA /* cpu6502.c */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		CCFBC66AD9A7A8D03C7E68E3 /* GP160.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GP160.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A44BE281EBD96143192231FA /* cpu6502.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = cpu6502.c; path = ../core/cpu6502.c; sourceTree = SOURCE_ROOT; };
+		445931711A93707010C19103 /* cpu6502.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = cpu6502.h; path = ../core/cpu6502.h; sourceTree = SOURCE_ROOT; };
+		D3C4B5A6F7E8091A2B3C4D5E /* GP160.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = GP160.xcconfig; sourceTree = "<group>"; };
+		83943EFCA668220220FA8C0A /* gp160.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = gp160.c; path = ../core/gp160.c; sourceTree = SOURCE_ROOT; };
+		C2B3D4E5F60718293A4B5C6D /* gp160_bin.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = gp160_bin.c; path = ../core/gp160_bin.c; sourceTree = SOURCE_ROOT; };
+		E1F2A3B4C5D6E7F8A9B0C1D2 /* gmud.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = gmud.c; path = ../core/gmud.c; sourceTree = SOURCE_ROOT; };
+		E2F3A4B5C6D7E8F9A0B1C2D3 /* gmud.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = gmud.h; path = ../core/gmud.h; sourceTree = SOURCE_ROOT; };
+		D2E3F4A5B6C7D8E9F0A1B2C3 /* link.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = link.c; path = ../core/link.c; sourceTree = SOURCE_ROOT; };
+		D3E4F5A6B7C8D9E0F1A2B3C4 /* link.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = link.h; path = ../core/link.h; sourceTree = SOURCE_ROOT; };
+		881ADD4F8E666C5D5C16E184 /* gp160.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = gp160.h; path = ../core/gp160.h; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		705F2391C728183AF49B8EE3 /* GP160 */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = GP160;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		089BAB4D1DCA02A9A84BB5AD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		78E49F9F1FC05A7E93106BC2 = {
+			isa = PBXGroup;
+			children = (
+				705F2391C728183AF49B8EE3 /* GP160 */,
+				F346391A314B02652188D6E2 /* Core */,
+				D3C4B5A6F7E8091A2B3C4D5E /* GP160.xcconfig */,
+				93D58131F8B61B2A77224073 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F346391A314B02652188D6E2 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				881ADD4F8E666C5D5C16E184 /* gp160.h */,
+				83943EFCA668220220FA8C0A /* gp160.c */,
+				C2B3D4E5F60718293A4B5C6D /* gp160_bin.c */,
+				E2F3A4B5C6D7E8F9A0B1C2D3 /* gmud.h */,
+				E1F2A3B4C5D6E7F8A9B0C1D2 /* gmud.c */,
+				D2E3F4A5B6C7D8E9F0A1B2C3 /* link.c */,
+				D3E4F5A6B7C8D9E0F1A2B3C4 /* link.h */,
+				445931711A93707010C19103 /* cpu6502.h */,
+				A44BE281EBD96143192231FA /* cpu6502.c */,
+			);
+			name = Core;
+			sourceTree = "<group>";
+		};
+		93D58131F8B61B2A77224073 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CCFBC66AD9A7A8D03C7E68E3 /* GP160.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5F5B5F921AE1ED3269A59B8C /* GP160 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1C6F8E07E07B9335C2C1574E /* Build configuration list for PBXNativeTarget "GP160" */;
+			buildPhases = (
+				833718BEE9830D9BCC60444E /* Sources */,
+				089BAB4D1DCA02A9A84BB5AD /* Frameworks */,
+				1B11007C89626F41A965A92C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				705F2391C728183AF49B8EE3 /* GP160 */,
+			);
+			name = GP160;
+			productName = GP160;
+			productReference = CCFBC66AD9A7A8D03C7E68E3 /* GP160.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4D08664D0B0C8667A5B3BC82 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					5F5B5F921AE1ED3269A59B8C = {
+						CreatedOnToolsVersion = 27.0;
+					};
+				};
+			};
+			buildConfigurationList = 921B1713E2CCC4024EF298BF /* Build configuration list for PBXProject "GP160" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 78E49F9F1FC05A7E93106BC2;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 93D58131F8B61B2A77224073 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5F5B5F921AE1ED3269A59B8C /* GP160 */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1B11007C89626F41A965A92C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		833718BEE9830D9BCC60444E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				54CA89026FCD5371F09CAE4E /* gp160.c in Sources */,
+				B1A2C3D4E5F60718293A4B5C /* gp160_bin.c in Sources */,
+				E3F4A5B6C7D8E9F0A1B2C3D4 /* gmud.c in Sources */,
+				D1E2F3A4B5C6D7E8F9A0B1C2 /* link.c in Sources */,
+				FE165B2E64A1B0421D7B69A4 /* cpu6502.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		07C907A62DF535DB768E0ACB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D3C4B5A6F7E8091A2B3C4D5E /* GP160.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C2026D72BBD387BF94FB12ED /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D3C4B5A6F7E8091A2B3C4D5E /* GP160.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				GCC_OPTIMIZATION_LEVEL = s;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		9C47903D3812D30CDE159C07 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Info.plist;
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/../core";
+				INFOPLIST_KEY_CFBundleDisplayName = GP160;
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jacul.gp160;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "GP160/GP160-Bridging-Header.h";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BB22B0DE18555DAF287A718B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Info.plist;
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/../core";
+				INFOPLIST_KEY_CFBundleDisplayName = GP160;
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jacul.gp160;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "GP160/GP160-Bridging-Header.h";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		921B1713E2CCC4024EF298BF /* Build configuration list for PBXProject "GP160" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				07C907A62DF535DB768E0ACB /* Debug */,
+				C2026D72BBD387BF94FB12ED /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1C6F8E07E07B9335C2C1574E /* Build configuration list for PBXNativeTarget "GP160" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9C47903D3812D30CDE159C07 /* Debug */,
+				BB22B0DE18555DAF287A718B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4D08664D0B0C8667A5B3BC82 /* Project object */;
+}

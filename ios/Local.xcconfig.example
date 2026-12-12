@@ -1,0 +1,10 @@
+// Local, untracked build settings.
+//
+// Copy to Local.xcconfig and fill in. Local.xcconfig is gitignored because a team ID
+// identifies its owner and does not belong in the repository. Find yours under
+// Xcode > Settings > Accounts, or at developer.apple.com > Membership details.
+//
+// This file only affects building in Xcode. device.sh reads DEVELOPMENT_TEAM from here
+// too, and passes it on the xcodebuild command line.
+
+DEVELOPMENT_TEAM =

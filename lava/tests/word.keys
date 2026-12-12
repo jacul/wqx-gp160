@@ -1,0 +1,15 @@
+run 1
+tap 138 136
+run 1
+tap 120 104
+run 1
+key confirm
+run 2
+snap
+tap 24 72
+run 2
+tap 24 104
+run 2
+tap 20 118
+run 2
+snap
